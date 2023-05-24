@@ -2,7 +2,7 @@
 
 ## Analyseren
 
-## Afspraken
+### Afspraken
 
 * Meer naar elkaar luisteren
 
