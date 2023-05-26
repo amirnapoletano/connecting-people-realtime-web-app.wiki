@@ -2,6 +2,9 @@
 
 ## Analyseren
 
+<img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/34092733/5f679440-cc32-4d4f-bffd-c22e8a41749b">
+
+
 ### Afspraken
 
 * Meer naar elkaar luisteren
