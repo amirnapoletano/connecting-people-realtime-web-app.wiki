@@ -13,7 +13,7 @@
 
 ## Ontwerpen 
 
-<img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/e4c27c7b-c38c-4df1-a9d6-40486c7dd835">
+<img width="423" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/e4c27c7b-c38c-4df1-a9d6-40486c7dd835">
 
 ## Bouwen
 
