@@ -16,6 +16,7 @@
 <img width="523" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/e4c27c7b-c38c-4df1-a9d6-40486c7dd835">
 
 ## Bouwen
+Wij kozen ervoor om een chatroom te maken voor de OBA. Hiervoor moesten we gebruik maken van socket.io
 
 ## Integreren
 
