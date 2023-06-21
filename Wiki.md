@@ -54,8 +54,11 @@ Ook gingen we wireframes schetsen, we checkde bij medestudenten en docenten om h
 
 <img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/dad22b59-2a9c-41f0-9e85-3447376dc7c4">
 
-
-
 ## Integreren
+
+In de integratiefase voeren we de aanpassingen door zodat iedereen ze kan zien en er op verder kan bouwen.
+
+Hier zie je de pull-request die Amir heeft aangemaakt voor zijn deel van het project. Namelijk de functionaliteit voor de rode button rechts onderin die in elke pagina toegankelijk is.
+https://github.com/amirdev98/connecting-people-realtime-web-app/pull/9
 
 ## Testen
