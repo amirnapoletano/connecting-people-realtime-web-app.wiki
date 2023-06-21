@@ -49,7 +49,12 @@ Ook gingen we wireframes schetsen, we checkde bij medestudenten en docenten om h
 <img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/34092733/5f679440-cc32-4d4f-bffd-c22e8a41749b">
 
 ## Bouwen
-Wij kozen ervoor om een chatroom te maken voor de OBA. Hiervoor moesten we gebruik maken van socket.io
+
+<img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/5619fe81-c0f8-4721-9dc6-45ec9ae244bb">
+
+<img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/dad22b59-2a9c-41f0-9e85-3447376dc7c4">
+
+
 
 ## Integreren
 
