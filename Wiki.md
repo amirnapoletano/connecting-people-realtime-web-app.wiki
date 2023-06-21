@@ -4,7 +4,7 @@
 
 In de analyseer fase maakte we als team regels en team doelen om daar dit project gezamenlijk aan te houden.
 
-## Teamdoelen 
+### Teamdoelen 
 Wat willen we als groep bereiken?
 * Goede communicatie
 * Beter worden in teamverband
@@ -13,7 +13,7 @@ Wat willen we als groep bereiken?
 * Beter met elkaar de leertaak analyseren
 * Stand ups houden
 
-## Regels en actiepunten
+##3 Regels en actiepunten
 Welke regels volgen we? Hoe communiceren we met elkaar en houden we elkaar op de hoogte? 
 Hoe maken we beslissingen?
 
@@ -42,11 +42,11 @@ We beginnen ontwerpen door een brainstorm vast te stellen wat wij gaan opleveren
 
 Eerst houden we een brainstorm over het te realiseren realtime product. Daarna maakte we een morphological chart om systematisch ideeën te genereren. Dit deden we door tenminste 10 ideeën te verzameld en te schetsen.
 
-<img width="723" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/e4c27c7b-c38c-4df1-a9d6-40486c7dd835">
+<img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/e4c27c7b-c38c-4df1-a9d6-40486c7dd835">
 
 Ook gingen we wireframes schetsen, we checkde bij medestudenten en docenten om het te verbeteren met de nieuwe inzichten. Vervolgens werkte we onze wireframes uit in een schets en linken we ze aan elkaar zodat een digitale wireflow ontstaat.
 
-<img width="223" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/34092733/5f679440-cc32-4d4f-bffd-c22e8a41749b">
+<img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/34092733/5f679440-cc32-4d4f-bffd-c22e8a41749b">
 
 ## Bouwen
 Wij kozen ervoor om een chatroom te maken voor de OBA. Hiervoor moesten we gebruik maken van socket.io
