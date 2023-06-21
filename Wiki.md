@@ -24,6 +24,22 @@ We communiceren met elkaar via discord
 * Zoveel mogelijk aanwezig zijn
 * Dag van te voren aangeven dat je niet aanwezig gaat zijn
 
+Wij hebben samen de taken onderling verdeeld, hiervoor hebben wij gebruik gemaakt van Projectboard op GitHub. Wij hebben userstories gemaakt en dit verwerkt in verschillende issues.
+
+<img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/29a1526c-4e2a-4262-a4f5-e638db5b4e41">
+
+Ook onderzochten we de verschillen binnen de states.
+
+* Blank/Empty state: Dit is als je naar een pagina kijkt en er staat nog niets op. Het is als een leeg vel papier waar je nog niets op hebt getekend of geschreven.
+* Loading state: Dit gebeurt wanneer de pagina nog aan het laden is. Je ziet misschien een draaiend wieltje of een ander teken dat laat zien dat de computer nog bezig is.
+* Partial state: Dit gebeurt wanneer slechts een deel van de pagina is geladen. Het is als een puzzel waar sommige stukjes ontbreken. Je kunt al een * beetje zien, maar nog niet het hele plaatje.
+* Error state: Dit gebeurt wanneer er iets misgaat op de pagina. Het is als een rood waarschuwingsbord dat aangeeft dat er iets fout is gegaan. Misschien werkt een knop niet of is er een probleem met de verbinding.
+* Ideal state: Dit is wanneer alles perfect werkt en de pagina eruitziet zoals het hoort. Het is als een mooie tekening die je hebt gemaakt of een spel dat soepel werkt zonder problemen.
+
+
+
+
+
 <img width="223" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/34092733/5f679440-cc32-4d4f-bffd-c22e8a41749b">
 
 
