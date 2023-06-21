@@ -26,7 +26,7 @@ We communiceren met elkaar via discord
 
 Wij hebben samen de taken onderling verdeeld, hiervoor hebben wij gebruik gemaakt van Projectboard op GitHub. Wij hebben userstories gemaakt en dit verwerkt in verschillende issues.
 
-<img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/29a1526c-4e2a-4262-a4f5-e638db5b4e41">
+<img width="423" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/29a1526c-4e2a-4262-a4f5-e638db5b4e41">
 
 Ook onderzochten we de verschillen binnen de states.
 
