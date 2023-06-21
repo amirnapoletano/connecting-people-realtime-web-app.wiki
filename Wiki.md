@@ -62,3 +62,13 @@ Hier zie je de pull-request die Amir heeft aangemaakt voor zijn deel van het pro
 https://github.com/amirdev98/connecting-people-realtime-web-app/pull/9
 
 ## Testen
+
+<img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/92272a2b-ae94-446f-9abb-567f7d7be339">
+
+1. Buttons do not have an accessible name
+
+Wanneer een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan als "knop", waardoor deze onbruikbaar wordt voor gebruikers die afhankelijk zijn van schermlezers. Door de aandachtspunt te verbeteren heb ik een aria-label="verzend button" mee gegeven voor beter verduidelijking.
+
+1. Form elements do not have associated labels
+
+Labels zorgen ervoor dat formulierbesturingselementen correct worden aangekondigd door ondersteunende technologieën, zoals schermlezers. Door de aandachtspunt te verbeteren heb ik een  aria-label="input veld" mee gegeven voor beter verduidelijking.
