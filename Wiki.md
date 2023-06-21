@@ -69,6 +69,6 @@ https://github.com/amirdev98/connecting-people-realtime-web-app/pull/9
 
 Wanneer een knop geen toegankelijke naam heeft, kondigen schermlezers deze aan als "knop", waardoor deze onbruikbaar wordt voor gebruikers die afhankelijk zijn van schermlezers. Door de aandachtspunt te verbeteren heb ik een aria-label="verzend button" mee gegeven voor beter verduidelijking.
 
-1. Form elements do not have associated labels
+2. Form elements do not have associated labels
 
 Labels zorgen ervoor dat formulierbesturingselementen correct worden aangekondigd door ondersteunende technologieën, zoals schermlezers. Door de aandachtspunt te verbeteren heb ik een  aria-label="input veld" mee gegeven voor beter verduidelijking.
