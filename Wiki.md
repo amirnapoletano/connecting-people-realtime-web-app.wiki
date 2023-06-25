@@ -42,11 +42,11 @@ We beginnen ontwerpen door een brainstorm vast te stellen wat wij gaan opleveren
 
 Eerst houden we een brainstorm over het te realiseren realtime product. Daarna maakte we een morphological chart om systematisch ideeën te genereren. Dit deden we door tenminste 10 ideeën te verzameld en te schetsen.
 
-<img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/e4c27c7b-c38c-4df1-a9d6-40486c7dd835">
+<img width="523" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/e4c27c7b-c38c-4df1-a9d6-40486c7dd835">
 
 Ook gingen we wireframes schetsen, we checkde bij medestudenten en docenten om het te verbeteren met de nieuwe inzichten. Vervolgens werkte we onze wireframes uit in een schets en linken we ze aan elkaar zodat een digitale wireflow ontstaat.
 
-<img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/34092733/5f679440-cc32-4d4f-bffd-c22e8a41749b">
+<img width="523" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/34092733/5f679440-cc32-4d4f-bffd-c22e8a41749b">
 
 ## Bouwen
 
