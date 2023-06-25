@@ -48,6 +48,8 @@ Ook gingen we wireframes schetsen, we checkde bij medestudenten en docenten om h
 
 <img width="523" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/34092733/5f679440-cc32-4d4f-bffd-c22e8a41749b">
 
+Hier maakte wij een morphological chart om systematisch ideeën te genereren. We zorgde voor om tenminste 10 ideeën te verzamelen.
+
 ## Bouwen
 
 <img width="323" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/5619fe81-c0f8-4721-9dc6-45ec9ae244bb">
