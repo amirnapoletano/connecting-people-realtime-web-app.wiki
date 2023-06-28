@@ -58,12 +58,16 @@ Ook gingen we wireframes schetsen, we checkde bij medestudenten en docenten om h
 
 Hier maakte wij gezamelijk een morphological chart om systematisch ideeën te genereren. We zorgde voor om tenminste 10 ideeën te verzamelen.
 
+**Button**
 Het eerste gebied voor ideeen was hoe de uiterlijk van de button eruit zou komen te zien. We bedachten hiervoor een arrow, het woord 'send' of een arrow met een border-line. Het eerste idee leek voor ons het meest aantrekkelijke voor een chatroom omdat dit het minste ruimte gebruikt.
 
+**Chat input**
 Het tweede gebied was chat input. Hier verzonnen we ideeën hoe de bezoeker kan communiceren met een oba medewerker zoals zelf een bericht typen of een keuze krijgen tussen vragen die wij voorstellen. Zelf een bericht typen vonden wij het meest efficiënter omdat je dan jou vraag in je eigen woorden kan verwoorden en je niet het geval hebt dat je bij het 2de idee jou vraag er misschien niet tussen staat.
 
+**Form**
 Het 3de gebied is de uiterlijk van de formulier. Hiervoor bedachten we vierkant, rond of vierkant met een border radius. Amir koos er voor om zijn chatroom vierkant te maken. Mohamed en ik vonden juist een vierkant met een border-radius aantrekkelijker en gebruikte dit ook in onze chatroom.
 
+**Ligging**
 Als laatst hadden we ook nog een gebied voor ideeën voor de ligging van de berichten. We konden ervoor kiezen om de berichten onder elkaar te plaatsen of juist aan de kant van de gebruiker te zetten. We kozen voor het 2de idee omdat dit het duidelijk maakt wie welke bericht verstuurd heeft. Alle berichten van de bezoeker zou aan de rechter kant plaats vinden en de berichten van de oba medewerkers aan de linker kant. Dit maakt het meer overzichtelijker.
 
 ## Bouwen
