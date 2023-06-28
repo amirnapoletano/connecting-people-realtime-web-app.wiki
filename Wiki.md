@@ -42,7 +42,15 @@ We beginnen ontwerpen door een brainstorm vast te stellen wat wij gaan opleveren
 
 Eerst houden we een brainstorm over het te realiseren realtime product. Daarna maakte we een morphological chart om systematisch ideeën te genereren. Dit deden we door tenminste 10 ideeën te verzameld en te schetsen.
 
+In de ontwerpfase maken wij schetsen en code en afspraken voor designs. In dit project gingen wij ons richten op de performance van websites. Om de performance te verbeteren konden wij verschillende performance technieken toepassen. Deze technieken hebben effect op de HTML, CSS en/of JS. De afspraken over hoe wij dit in code en design gaan doen legde we vast in de living styleguide. 
+
+In dit project tekende we de structuur van de website die we wouden maken in een Sitemap en bedachten we wat op de pagina's moesten komen te staan. Vervolgens schetste we de User Stories waar wij aan wouden gaan werken in een wireflow en maakte we gezamenlijk breakdown-schetsen. 
+
 <img width="523" alt="image" src="https://github.com/amirdev98/connecting-people-realtime-web-app/assets/112856021/e4c27c7b-c38c-4df1-a9d6-40486c7dd835">
+
+De pagina’s waar de bezoeker terecht zouden komen zijn de index, de detail en de succes page. We schetste de pagina uit door te tekenen hoe wij dachten dat de pagina als eind resultaat eruit zou zien. Hierdoor kregen we een beeld hoe we het zouden kunnen bouwen. Het schetsen van breakdowns hielp hierbij. De kleuren die we wouden gebruiken hielden we uit de living styleguide. Door dit al bij de schets te tekenen wisten we hoe de kleuren die we nodig hadden heten.  Voor de index pagina tekende ik alvast de breakdowns voor de lay-out die ik wou gebruiken. Dit hielp me met het beginnen van het bouwen.
+
+Ook schreef we onder de pagina wat de pagina’s precies doen. En maakte we van de schets een wireflow. Dit toont namelijk de stroom van het ene pagina of scherm naar een andere pagina of scherm. Dit is vooral handig voor toepassingen waar interactie tussen gebruiker en toepassing zeer belangrijk en/of zeer complex is. 
 
 Ook gingen we wireframes schetsen, we checkde bij medestudenten en docenten om het te verbeteren met de nieuwe inzichten. Vervolgens werkte we onze wireframes uit in een schets en linken we ze aan elkaar zodat een digitale wireflow ontstaat.
 
